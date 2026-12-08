@@ -1,0 +1,31 @@
+const users=[
+    {
+        id:1,
+        name:"Dawood",
+        email:"dawood@gmail.com",
+        gender:"Male",
+        status:"Active"
+    },
+    {
+        id:2,
+        name:"Sulaim",
+        email:"sulaim@gmail.com",
+        gender:"Female",
+        status:"Inactive"
+    },
+    {
+        id:3,
+        name:"Yousuf",
+        email:"yousuf@gmail.com",
+        gender:"Male",
+        status:"Inactive"
+    },
+    {
+        id:4,
+        name:"Ghulam",
+        email:"ghulam@gmail.com",
+        gender:"Male",
+        status:"Active"
+    }
+];
+export default users;
